@@ -2,7 +2,7 @@
 
 **STAYO** is a comprehensive Java-based desktop application designed to streamline the management of hostel facilities. It provides dedicated portals for both administrators and students (allotees) to handle daily operations efficiently.
 
-## 🚀 Key Features
+## Key Features
 
 ### For Administrators
 - **Dashboard**: Centralized control panel (`ControlPanelAdmin`) for managing all hostel activities.
@@ -18,21 +18,21 @@
 - **Bill Payment**: View billing status.
 - **Complaint Submission**: File complaints regarding facilities.
 
-## 🛠️ Technologies Used
+## Technologies Used
 - **Language**: Java
 - **GUI Framework**: Swing (Customized with modern UI components and glassmorphism effects)
 - **Database**: Microsoft Access (`.accdb`)
 - **Database Connectivity**: JDBC with UCanAccess
 - **Build Tool**: Apache Ant (NetBeans project structure)
 
-## 📋 Prerequisites
+## Prerequisites
 - **Java Development Kit (JDK)**: JDK 8 or higher.
 - **NetBeans IDE**: Recommended for opening and running the project directly.
 - **Microsoft Access** (Optional): To view or modify the database file manually.
 
-## ⚙️ Setup & Installation
+## Setup & Installation
 
-### ⚠️ Critical Configuration
+### Critical Configuration
 The project currently uses a **hardcoded database path**. You must strictly follow one of the two options below for the application to work:
 
 #### Option A: Move the Project (Recommended)
@@ -54,18 +54,20 @@ The project currently uses a **hardcoded database path**. You must strictly foll
 3.  Ensure all required JAR libraries (UCanAccess and dependencies) are added to the project's library path. *Note: The `Database` folder or `lib` folder usually contains these drivers.*
 4.  Right-click `MainPage.java` and select **Run File**.
 
-## 🖥️ Usage
+## Usage
 - **Main Interface**: The application launches a modern landing page allowing users to Login or Book rooms.
 - **Login**:
   - **Admin Login**: Access strict administrative features.
   - **Allotee Login**: Access student-specific features.
 - **Room Booking**: Browse rooms and confirm bookings via the `Rooms` interface.
 
-## 📂 Project Structure
+## Project Structure
 - `src/hostel_management_system/`: Contains all Java source files.
 - `database/`: Contains the MS Access database file (`DATABASE1.accdb`).
 - `build.xml`: Ant build script.
 - `Images/`: Contains UI assets and icons.
 
-## 📝 License
+* **Developed By**: [Muhammad Ubaid Raza](https://ubaidraza-jpg.github.io/portfolio/)
+  
+## License
 This project is for educational and portfolio purposes.
